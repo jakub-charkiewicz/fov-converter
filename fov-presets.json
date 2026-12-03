@@ -1,0 +1,161 @@
+{
+  "source": "https://gcscheats.com/tools/fov-converter/",
+  "license": "CC BY 4.0",
+  "note": "reference_aspect 'screen' means the angle is measured across the player's own monitor. slider_scale: degrees = origin + (slider - origin) * scale (Apex Legends' compressed slider).",
+  "presets": [
+    {
+      "id": "cs2",
+      "name": "Counter-Strike 2 / CS:GO",
+      "axis": "horizontal",
+      "reference_aspect": "4:3",
+      "min": 90.0,
+      "max": 90.0,
+      "kind": "game"
+    },
+    {
+      "id": "apex",
+      "name": "Apex Legends",
+      "axis": "horizontal",
+      "reference_aspect": "4:3",
+      "min": 70.0,
+      "max": 110.0,
+      "slider_scale": 0.9625,
+      "slider_scale_origin": 70.0,
+      "kind": "game"
+    },
+    {
+      "id": "cod",
+      "name": "Call of Duty / Warzone",
+      "axis": "horizontal",
+      "reference_aspect": "16:9",
+      "min": 60.0,
+      "max": 120.0,
+      "kind": "game"
+    },
+    {
+      "id": "overwatch",
+      "name": "Overwatch 2",
+      "axis": "horizontal",
+      "reference_aspect": "16:9",
+      "min": 80.0,
+      "max": 103.0,
+      "kind": "game"
+    },
+    {
+      "id": "pubg",
+      "name": "PUBG (first person)",
+      "axis": "horizontal",
+      "reference_aspect": "16:9",
+      "min": 80.0,
+      "max": 103.0,
+      "kind": "game"
+    },
+    {
+      "id": "r6",
+      "name": "Rainbow Six Siege",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "min": 60.0,
+      "max": 90.0,
+      "kind": "game"
+    },
+    {
+      "id": "bf6",
+      "name": "Battlefield 6",
+      "axis": "horizontal",
+      "reference_aspect": "16:9",
+      "min": 85.0,
+      "max": 120.0,
+      "kind": "game"
+    },
+    {
+      "id": "battlefield",
+      "name": "Battlefield 2042 / V / 1 (vertical)",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "kind": "game"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "min": 70.0,
+      "max": 90.0,
+      "kind": "game"
+    },
+    {
+      "id": "tarkov",
+      "name": "Escape from Tarkov",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "min": 50.0,
+      "max": 75.0,
+      "kind": "game"
+    },
+    {
+      "id": "minecraft",
+      "name": "Minecraft (Java)",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "min": 30.0,
+      "max": 110.0,
+      "kind": "game"
+    },
+    {
+      "id": "finals",
+      "name": "The Finals",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "min": 45.0,
+      "max": 100.0,
+      "kind": "game"
+    },
+    {
+      "id": "hunt",
+      "name": "Hunt: Showdown 1896",
+      "axis": "horizontal",
+      "reference_aspect": "16:9",
+      "min": 85.0,
+      "max": 110.0,
+      "kind": "game"
+    },
+    {
+      "id": "grayzone",
+      "name": "Gray Zone Warfare",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "min": 50.0,
+      "max": 75.0,
+      "kind": "game"
+    },
+    {
+      "id": "hscreen",
+      "name": "Horizontal FOV on my screen",
+      "axis": "horizontal",
+      "reference_aspect": "screen",
+      "kind": "measurement"
+    },
+    {
+      "id": "h169",
+      "name": "Horizontal FOV (16:9 reference)",
+      "axis": "horizontal",
+      "reference_aspect": "16:9",
+      "kind": "measurement"
+    },
+    {
+      "id": "h43",
+      "name": "Horizontal FOV (4:3 reference)",
+      "axis": "horizontal",
+      "reference_aspect": "4:3",
+      "kind": "measurement"
+    },
+    {
+      "id": "vert",
+      "name": "Vertical FOV",
+      "axis": "vertical",
+      "reference_aspect": null,
+      "kind": "measurement"
+    }
+  ]
+}
